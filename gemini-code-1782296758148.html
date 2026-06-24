@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كوثر قاسم | خبيرة التسويق الرقمي وإدارة الحملات</title>
+    <style>
+        /* ستايل مينيماليست كلاسيك وأنيق */
+        :root {
+            --bg-color: #fcfbfa;
+            --text-main: #1a1a1a;
+            --text-muted: #5a5a5a;
+            --accent-color: #1b2a47; /* كحلي كلاسيك */
+            --card-bg: #ffffff;
+            --border-color: #eae8e5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+        }
+
+        /* قسم التعريف الشخصي */
+        .hero-section {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .hero-img-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-img {
+            max-width: 320px;
+            width: 100%;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* الأقسام العامة */
+        .container {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 26px;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+            color: var(--accent-color);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: var(--accent-color);
+            margin: 15px auto 0;
+        }
+
+        /* شبكة النماذج والحملات */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .portfolio-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-body h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        .card-body p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* قسم آراء العملاء */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 20px;
+        }
+
+        .testimonial-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: var(--accent-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 100px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KAWTHAR QASSIM</div>
+    </header>
+
+    <!-- قسم الهيرو / التعريف الشخصي -->
+    <section class="hero-section">
+        <div class="hero-text">
+            <h1>صناعة الحملات الإعلانية التي تحقق نتائج حقيقية</h1>
+            <p>مرحباً، أنا كوثر قاسم. مهندسة ومستشارة تسويق رقمي، متخصصة في بناء وتوجيه الحملات الإعلانية الذكية التي تضاعف المبيعات وتصنع حضوراً رقمياً لا يُنسى لعلامتك التجارية.</p>
+        </div>
+        <div class="hero-img-container">
+            <!-- صورتج الشخصية -->
+            <img src="image_8ac080.jpg" alt="كوثر قاسم" class="hero-img">
+        </div>
+    </section>
+
+    <!-- قسم نماذج الشغل والحملات -->
+    <section class="container">
+        <h2 class="section-title">نماذج من نتائج الحملات الإعلانية</h2>
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-card">
+                <img src="image_8ac004.jpg" alt="تحليل أداء الحملة 1">
+                <div class="card-body">
+                    <h3>تحقيق أكثر من 1,700 محادثة</h3>
+                    <p>إدارة وتوجيه الإعلانات بكفاءة عالية لتقليل تكلفة الرسالة الواحدة وتحقيق أعلى معدل تحويل للمبيعات.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="image_8ac009.jpg" alt="تحليل أداء الحملة 2">
+                <div class="card-body">
+                    <h3>تحسين كلفة الرسائل المباشرة</h3>
+                    <p>الوصول إلى نتائج ممتازة بكلفة تبدأ من 0.11$ للمحادثة الواحدة، مما يضمن استغلال الميزانية بأفضل شكل ممكن.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="image_8ac026.jpg" alt="تحليل أداء الحملة 3">
+                <div class="card-body">
+                    <h3>حملات تفاعلية مستمرة</h3>
+                    <p>متابعة وتحليل مستمر للأرقام لضمان استقرار أداء الإعلانات وتحقيق تدفق يومي للزبائن المهتمين فعلياً.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="image_8ac02b.png" alt="حملة Luxury Shein">
+                <div class="card-body">
+                    <h3>حملة أزياء Luxury Shein</h3>
+                    <p>استهداف دقيق جداً للمهتمين بالمنتجات الفاخرة بكلفة ضئيلة جداً مقارنة بالعائد على الإنفاق الإعلاني.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم آراء العملاء -->
+    <section class="container">
+        <h2 class="section-title">ماذا يقول العملاء عن النتائج؟</h2>
+        <div class="testimonials-grid">
+            
+            <div class="testimonial-card">
+                <img src="image_8ac00c.jpg" alt="رأي عميل - أرباح ومبيعات">
+                <p style="margin-top: 15px; font-size: 14px; color: var(--text-muted); text-align: center;">تحقيق أرباح تصل إلى 4 ملايين وتجاوز مبيعات الـ 30 درزن خلال شهرين فقط.</p>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="image_8ac045.png" alt="رأي عميل - إحصائيات يومية">
+                <p style="margin-top: 15px; font-size: 14px; color: var(--text-muted); text-align: center;">مبيعات يومية تتجاوز 3 ملايين دينار مع تدفق مستمر للطلبات الناجحة.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 كوثر قاسم. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
